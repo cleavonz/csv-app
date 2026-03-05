@@ -1,0 +1,6 @@
+id,type,name,description,masterId
+1,master,John Doe,Master Client A,
+2,client,Jane Doe,Child of Master A,1
+5,master,Test Master,Test Description,
+6,client,Updated Test Client,Client Description,5
+7,master,cz test,cleavon test,
